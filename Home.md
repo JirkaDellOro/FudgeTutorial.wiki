@@ -33,12 +33,21 @@ Falls die Installation erfolgreich abgeschlossen wurde, sieht man jetzt ein leer
 
 
 # Fundamentals
+Hier erklären wir die ersten Schritte in FUDGE und wie alles aufgebaut ist, um dir deinen Einstieg in die Engine zu vereinfachen, falls es noch Fragen nach dem Tutorial geben sollte, zögere nicht ein Issue zu schreiben, oder im Discord im Spiellabor nach Hilfe zu rufen.
 
 ## Erstellen eines neuen Projektes
+Um ein neues Projekt in FUDGE zu starten, geht man unter Project - New , und wählt den Ordner eurer Wahl aus. Der Editor wird dort alle Daten erstellen, du für dein Projekt benötigst, sowie alle Veränderungen vornehmen, die du im Projekt unternommen hast.
 ## Überblick Editor
 ## Überblick Ordnerstruktur
+Dein Projekt ist nun erstellt. Im Explorer kannst du nun alle Daten anschauen, die FUDGE erstellt hat.
+[Bild OrdnerStruktur]
+Hier kannst du auch, nach Bedarf, eigene Dateien einfügen, die du für dein Projekt benötigen magst.
 ## Graph erstellen
-## Mesh und Materials erstellen
+Das Projekt wurde erstellt, jedoch ist noch kein Inhalt vorhanden, um das Projekt anzuschauen. Falls du dein Projekt jetzt schon sehen möchtest, wird dir der Internetbrowser folgendes mitteilen:
+[Bild ErrorNothingHere]
+Um etwas auf dem Browser zu sehen, müssen wir nun einen Graph, ein Mesh und Material in das Projekt hinzufügen.
+[BildAblauf addGraph,addMesh,addMaterial]
+## (Mesh und Materials erstellen)
 ## Projekt im Browser testen
 ## JSON Überblick
 ## Graph aufbauen
