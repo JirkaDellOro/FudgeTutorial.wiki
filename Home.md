@@ -14,8 +14,8 @@ Das FUDGE-Repository über Code -> Clone oder via GitHub Desktop öffnen und das
 
 ## FUDGE installieren
 Um FUDGE installieren zu können, muss man sicherstellen, dass man neben den lokalen Dateien, noch folgendes installiert hat:
-*Nodejs - wird benötigt um FUDGE zu installieren und zum Laufen zu bringen. Befolge die Installation auf https://nodejs.org/en
-*TypeScript - Dies ist optional, wird aber empfohlen um CustomScripts in FUDGE zu schreiben. Um global TypeScript zu installieren im Terminal npm install -g typescript eingeben. Alternativ, kann man auch JavaScript verwenden, um die Scripts zu schreiben.
+* Nodejs - wird benötigt um FUDGE zu installieren und zum Laufen zu bringen. Befolge die Installation auf https://nodejs.org/en
+* TypeScript - Dies ist optional, wird aber empfohlen um CustomScripts in FUDGE zu schreiben. Um global TypeScript zu installieren im Terminal npm install -g typescript eingeben. Alternativ, kann man auch JavaScript verwenden, um die Scripts zu schreiben.
 
 Ist dies erledigt, befolge nun folgende Schritte:
 * Die ZIP-Datei in den gewünschten Ordner entpacken
