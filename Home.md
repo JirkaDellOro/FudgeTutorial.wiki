@@ -23,9 +23,9 @@ Ist dies erledigt, befolge nun folgende Schritte:
 Wenn das Repository geklont wurde, kann man den ersten Schritt überspringen.
 ## Editor starten
 um den FUDGE-Editor jetzt zu öffnen, hat man folgende Möglichkeiten:
-*gebe electron Editor/Electron im Terminal ein
-*alternativ kann man auch npm run-script run verwenden
-*verwendet die FUDGE.bat datei im Ordner (nur Windows)
+* gebe electron Editor/Electron im Terminal ein
+* alternativ kann man auch npm run-script run verwenden
+* verwendet die FUDGE.bat datei im Ordner (nur Windows)
 ## User Interface
 Falls die Installation erfolgreich abgeschlossen wurde, sieht man jetzt ein leeres Fenster mit einer Browserkonsole.
 [Bild Editor empty]
