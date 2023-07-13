@@ -92,3 +92,6 @@ In der Index.html Datei des Projektes, kann man sehen, dass einige Zeilen auskom
 ## Arten von Manipulation
 ## Component-Script
 ## Interaction
+## Control
+## Time
+## Audio
