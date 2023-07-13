@@ -49,7 +49,13 @@ Um etwas auf dem Browser zu sehen, müssen wir nun einen Graph, ein Mesh und Mat
 [BildAblauf addGraph,addMesh,addMaterial]
 ## (Mesh und Materials erstellen)
 ## Projekt im Browser testen
+Wenn du das Projekt live im Browser testen oder auf anderen Geräten testen möchtest, kannst du dies über
+* LiveServer Plugin, welches VSC zur Verfügung stellt
+* localhost
+* GitHub Pages, wo du dein Projekt auf GitHub hochlädst
 ## JSON Überblick
+[BildInternalJSON]
+Im internal.json siehst du alle Ressourcen, die man im Laufe des Projektes erstellt hat, welche Attribute sie verfügen und wie sich zueinander verhalten. Fürs erste, sind die Ressourcen nur da, Zeit diese miteinander zu verknüpfen.
 ## Graph aufbauen
 ## Pivot
 ## Meshes und ihre Parameter
