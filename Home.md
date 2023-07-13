@@ -38,8 +38,10 @@ Hier erklären wir die ersten Schritte in FUDGE und wie alles aufgebaut ist, um 
 ## Erstellen eines neuen Projektes
 Um ein neues Projekt in FUDGE zu starten, geht man unter Project - New , und wählt den Ordner eurer Wahl aus. Der Editor wird dort alle Daten erstellen, du für dein Projekt benötigst, sowie alle Veränderungen vornehmen, die du im Projekt unternommen hast.
 ## Überblick Editor
+Ist das Projekt erstellt, kann man nun die Tabs für das editieren des Projektes öffnen. die Tabs lassen sich beliebig schließen und öffnen lassen, als auch beliebig im Fenster verschieben. Dies ermöglicht es deine Arbeitsumgebung nach eigenen Belieben zu gestalten.
+[BildExampleEditorAufbau]
 ## Überblick Ordnerstruktur
-Dein Projekt ist nun erstellt. Im Explorer kannst du nun alle Daten anschauen, die FUDGE erstellt hat.
+Da das Projekt lokal in deinem Ordner gespeichert ist, kannst du diese auch im Explorer einsehen. Hier werden alle Ressourcen erstellt und gespeichert, die du für dein Projekt benötigst.
 [Bild OrdnerStruktur]
 Hier kannst du auch, nach Bedarf, eigene Dateien einfügen, die du für dein Projekt benötigen magst.
 ## Graph erstellen
@@ -47,7 +49,6 @@ Das Projekt wurde erstellt, jedoch ist noch kein Inhalt vorhanden, um das Projek
 [Bild ErrorNothingHere]
 Um etwas auf dem Browser zu sehen, müssen wir nun einen Graph, ein Mesh und Material in das Projekt hinzufügen.
 [BildAblauf addGraph,addMesh,addMaterial]
-## (Mesh und Materials erstellen)
 ## Projekt im Browser testen
 Wenn du das Projekt live im Browser testen oder auf anderen Geräten testen möchtest, kannst du dies über
 * LiveServer Plugin, welches VSC zur Verfügung stellt
@@ -57,11 +58,32 @@ Wenn du das Projekt live im Browser testen oder auf anderen Geräten testen möc
 [BildInternalJSON]
 Im internal.json siehst du alle Ressourcen, die man im Laufe des Projektes erstellt hat, welche Attribute sie verfügen und wie sich zueinander verhalten. Fürs erste, sind die Ressourcen nur da, Zeit diese miteinander zu verknüpfen.
 ## Graph aufbauen
+Um die erstellten Ressourcen im Browser anzusehen, müssen diese erstmal einen Knoten angehängt werden.
+Dafür muss im Editor ein Knoten erstellt werden. Hinterher werden die Ressourcen hinzugefügt.
+[BildCreateNode]+[BildAppendRessources]
 ## Pivot
+Jeder Knoten und jede Ressource hat ihren eigenen Punkt im Koordinatensystem, um die sie sich bewegen, rotieren und skalieren lassen.
+[BildComponentAttributes]
+* Tipp: Man kann die Operationen über die Zahlenwerte bearbeiten, als auch per Tastenkombinationen ((translate),(rotate),(scale)) und mit der Maus im Grapheneditor bearbeiten.
 ## Meshes und ihre Parameter
+FUDGE bietet dir verschiedene Meshes an, die du für dein Projekt verwenden kannst.
+(kurze Beschreibungen zu den verschiedenen Meshes und ihre Besonderheiten/Funktionen)
+(Hier verweisen dass man bei Polygone mit der Tastenkombination alt+shift+arrowDown/Up Vertices hinzufügen kann)
 ## Materials
+(Shader kurze Beschreibung)
+(Erstellen von Texturen)
+(Wie man auch externen Ressourcen einbinden und verwenden kann(Fotos,Grafiken,etc.))
 ## Lights
+Die Szene benötigt Licht, damit man im Browser die Objekte sehen kann. Der Editor schaltet automatisch Licht ein, wenn er erkennt, dass im Graphen kein Licht existiert(Bild vom LichtIcon).
+Geben wir nun unserem Quader eine Licht Komponente.
+[BildCreateLight]
+Es gibt verschiedene Arten von ComponentLight. Wie sich die verschiedenen Arten verhalten, kann man in der FUDGE-Wiki einsehen.
+## Transform
+Wenn man ein Objekt mit verschiedenen Meshes verschieben möchte, muss man jedes einzelne Mesh nacheinander bewegen. das ist natürlich mühselig. Der einfache Weg ist es, die Nodes als Children an ein ParentNode anzuhängen und diese mit ComponentTransform zu verschieben.
+[BildCreateParentNode][BildAppendNodes][BildCreateComponentTransform]
+Man kann übrigens im internal.json, alle Abhängigkeiten und Werte verfolgen, falls dies im Editor nicht übersichtlich sind.
 ## HTML-Datei durchgehen
+In der Index.html Datei des Projektes, kann man sehen, dass einige Zeilen auskommentiert sind. Schau einen Blick drauf. Falls man zum Beispiel später im Projekt Physik benötigt, ist es notwendig, die Zeile hinterher zu unkommentieren, damit diese im Projekt eingebunden wird.
 ## Autoview-Script
 ## Coding
 ## Manipulation
