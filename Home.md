@@ -67,6 +67,19 @@ Jeder Knoten und jede Ressource hat ihren eigenen Punkt im Koordinatensystem, um
 * Tipp: Man kann die Operationen über die Zahlenwerte bearbeiten, als auch per Tastenkombinationen ((translate),(rotate),(scale)) und mit der Maus im Grapheneditor bearbeiten.
 ## Meshes und ihre Parameter
 FUDGE bietet dir verschiedene Meshes an, die du für dein Projekt verwenden kannst.
+* MeshCube -  Generates a simple cube with edges of length 1, each face consisting of two trigons
+* MeshPolygon - Generates a flat polygon. All trigons share vertex 0, so careful design is required to create concave polygons. Vertex 0 is also associated with the face normal.
+* MeshExtrusion - Generates an extrusion of a polygon by a series of transformations
+* MeshPyramid - Generates a simple pyramid with edges at the base of length 1 and a height of 1. The sides consisting of one, the base of two trigons
+* MeshQuad - Generates a simple quad with edges of length 1, the face consisting of two trigons
+* MeshTerrain - A terrain spreads out in the x-z-plane, 
+y is the height derived from the heightmap function. 
+The terrain is always 1 in size in all dimensions,fitting into the unit-cube. Resolution determines the number of quads in x and z dimension, scale the factor applied to the x,z-coordinates passed to the heightmap function. Standard function is the simplex noise implemented with FUDGE, but another function can be given.
+* MeshRelief - Generates a planar Grid and applies a Heightmap-Function to it.
+* MeshRotation - Generates a rotation of a polygon around the y-axis
+* MeshSphere - Generate a UV Sphere with a given number of sectors and stacks (clamped at 128*128)
+* MeshSprite - Generate two quads placed back to back, the one facing in negative Z-direction is textured reversed
+* MeshTorus - Generate a Torus with a given thickness and the number of major- and minor segments
 (kurze Beschreibungen zu den verschiedenen Meshes und ihre Besonderheiten/Funktionen)
 (Hier verweisen dass man bei Polygone mit der Tastenkombination alt+shift+arrowDown/Up Vertices hinzufügen kann)
 ## Materials
