@@ -93,9 +93,9 @@ The terrain is always 1 in size in all dimensions,fitting into the unit-cube. Re
 (Hier verweisen dass man bei Polygone mit der Tastenkombination alt+shift+arrowDown/Up Vertices hinzufügen kann)
 
 ## Materials
-(Shader kurze Beschreibung)
+(Shader kurze Beschreibung) Shader realisieren Oberflächeneigenschaften des 3D-Objekts, wie zum Beispiel Glanz und Mattheit, Unebenheiten, Farbe und Textur. Ohne Shader können wir das Mesh im Graph gar nicht sehen. FUDGE bietet verschiedene Shader für unterschiedliche Anwendungsfälle an.
 (Erstellen von Texturen)
-(Wie man auch externen Ressourcen einbinden und verwenden kann(Fotos,Grafiken,etc.))
+(Wie man auch externen Ressourcen einbinden und verwenden kann(Fotos,Grafiken,etc.)) Man kann auch Bilder, Grafiken oder Texturen extern in das Projekt laden und in die Shader einbinden. [BildLinkHfuToShader]
 
 ## Lights
 Die Szene benötigt Licht, damit man im Browser die Objekte sehen kann. Der Editor schaltet automatisch Licht ein, wenn er erkennt, dass im Graphen kein Licht existiert(Bild vom LichtIcon).
