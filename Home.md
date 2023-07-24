@@ -44,6 +44,9 @@ Ist das Projekt erstellt, kann man nun die Tabs für das editieren des Projektes
 
 [BildExampleEditorAufbau]
 
+Gut ist es zu wissen, das Theme vom Editor kannst du nach belieben ändern oder sogar selber eins gestalten. Gehe dabei unter HTML - Fudge.html und kommentiere das gewünschte Theme um oder lege ein neues Stylesheet an und binde es dann dort ein.
+Wichtig! Um Fehler frühzeitig zu erkennen und zu beobachten ist es ratsam, die Browserkonsole im Editor, als auch im Internetbrowser immer offen zu haben. Man kann auch die Meldungen von Fudge erweitern. [Bild changeBrowserConsoleSettings]
+
 ## Überblick Ordnerstruktur
 Da das Projekt lokal in deinem Ordner gespeichert ist, kannst du diese auch im Explorer einsehen. Hier werden alle Ressourcen erstellt und gespeichert, die du für dein Projekt benötigst.
 [Bild OrdnerStruktur]
