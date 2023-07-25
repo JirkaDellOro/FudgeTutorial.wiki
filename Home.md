@@ -149,7 +149,9 @@ In diesem Script befindet sich erstmals nur die Warnung, die du immer beim Start
 Im Source Ordner befindet sich neben der tsconfig Datei und dem @types Ordner nun 2 .ts Dateien: CustomComponentScript und Main.
 das CustomComponentScript heben wir uns für später auf. werfen wir erstmal einen Blick auf Main.ts.
 [BildMainTs]
- 
+Fürs erste steht da nicht viel drin. Wie wir dann mit Loop/Update arbeiten, wird in den folgenden Kapitel erklärt. Schauen wir erstmal, dass wir die Warnung aus der Konsole loswerden. Dafür builden wir einfach Main.ts das erste mal über die Entwicklungsumgebung(VSCode = CTRL+Shift+B - npm:build task).
+Nachdem dies abgeschlossen ist, sollte die Script.js Datei so aussehen:
+[BildScriptJsAfter]
 ## Manipulation
 
 ## Loop
