@@ -44,7 +44,7 @@ Ist das Projekt erstellt, kann man nun die Tabs für das editieren des Projektes
 
 [BildExampleEditorAufbau]
 
-Gut ist es zu wissen, das Theme vom Editor kannst du nach belieben ändern oder sogar selber eins gestalten. Gehe dabei unter HTML - Fudge.html und kommentiere das gewünschte Theme um oder lege ein neues Stylesheet an und binde es dann dort ein.
+Gut ist es zu wissen, das Theme vom Editor kannst du nach belieben ändern oder sogar selber eins gestalten. Gehe dabei unter HTML - Fudge.html und kommentiere das gewünschte Theme um oder lege ein neues Stylesheet an und binde es dann dort ein [BildLinkTheme].
 Wichtig! Um Fehler frühzeitig zu erkennen und zu beobachten ist es ratsam, die Browserkonsole im Editor, als auch im Internetbrowser immer offen zu haben. Man kann auch die Meldungen von Fudge erweitern. [Bild changeBrowserConsoleSettings]
 
 ## Überblick Ordnerstruktur
@@ -65,8 +65,9 @@ Wenn du das Projekt live im Browser testen oder auf anderen Geräten testen möc
 * GitHub Pages, wo du dein Projekt auf GitHub hochlädst
 
 ## JSON Überblick
+Im internal.json siehst du alle Ressourcen, die man im Laufe des Projektes erstellt hat, welche Attribute sie verfügen und wie sich zueinander verhalten. 
 [BildInternalJSON]
-Im internal.json siehst du alle Ressourcen, die man im Laufe des Projektes erstellt hat, welche Attribute sie verfügen und wie sich zueinander verhalten. Fürs erste, sind die Ressourcen nur da, Zeit diese miteinander zu verknüpfen.
+Fürs erste, sind die Ressourcen nur vorhanden. Im Laufe des Tutorials, wird sich die Datei stets verändern und erweitern, da wir neue Objekte hinzufügen und vorhandene miteinander verbinden. 
 ## Graph aufbauen
 Um die erstellten Ressourcen im Browser anzusehen, müssen diese erstmal einen Knoten angehängt werden.
 Dafür muss im Editor ein Knoten erstellt werden. Hinterher werden die Ressourcen hinzugefügt.
@@ -112,11 +113,27 @@ Wenn man ein Objekt mit verschiedenen Meshes verschieben möchte, muss man jedes
 Man kann übrigens im internal.json, alle Abhängigkeiten und Werte verfolgen, falls dies im Editor nicht übersichtlich sind.
 
 ## HTML-Datei durchgehen
-In der Index.html Datei des Projektes, kann man sehen, dass einige Zeilen auskommentiert sind. Schau einen Blick drauf. Falls man zum Beispiel später im Projekt Physik benötigt, ist es notwendig, die Zeile hinterher zu unkommentieren, damit diese im Projekt eingebunden wird.
+Die index.html Datei ist das Kernstück des Projektes. Hier kommt nämlich alles zusammen. In der Datei kann man den Namen, der Seite umbenennen, als auch alle Verlinkungen bearbeiten und einsehen(internal.json/CustomScript/AutoViewScript). Hier ist es auch hilfreich auf die Kommentare zu achten.
+Falls man zum Beispiel später im Projekt Physik benötigt, ist es notwendig, die Zeile hinterher zu unkommentieren, damit diese im Projekt eingebunden wird.
+Die Fudge-Core und -Aid Library werden in der html-Datei aus dem Internet geholt. Wenn man also lokal arbeiten möchte, ist es notwendig die Library lokal anzulegen und den Pfad in der Datei zu ändern.
+Das Dialog-Element ist am Start notwendig, damit Audio-Elemente(falls man diese eingebaut hat) gestarten werden können und die Maus-Position im Browser gelocked werden kann. Man kann das also wie eine Art "Start"-Knopf sehen. 
 
 ## Autoview-Script
+Das AutoView-Script ermöglicht das Einsehen des Graphen. Dank ihm können wir uns nun frei die Szene anschauen und überprüfen.
+Folgende Tastenkürzel sind hilfreich
+| Interaction   | Function                                             |
+| ------------- |:----------------------------------------------------:|
+| left click    | setting the point of rotation                        |
+| right click   | change viewing direction from the rotation point     |
+| mouse wheel   | zoom in/out                                          |
+
+### Aufbau Autoview-Script
+Das Script dient lediglich nur als eine Art "Startup". Es zeigt den Graph an, welcher in der HTML-Datei angegeben wird, spielt die Sounds ab, falls welche in der Szene existieren und fügt eine Orbit Kamera hinzu.
+Es wird nicht empfohlen, dieses Script zu erweitern. Stattdessen verwende die Zeilen als Schablone um ein Teil der Funktionalitäten in deinen Code zu implementieren, da das Script im Laufe des Projektes für dich obsolet wird.
+
 
 ## Coding
+Fürs weitere Coding wird TypeScript empfohlen.
 
 ## Manipulation
 
