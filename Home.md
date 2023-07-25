@@ -111,6 +111,7 @@ Es gibt verschiedene Arten von ComponentLight. Wie sich die verschiedenen Arten 
 Wenn man ein Objekt mit verschiedenen Meshes verschieben möchte, muss man jedes einzelne Mesh nacheinander bewegen. das ist natürlich mühselig. Der einfache Weg ist es, die Nodes als Children an ein ParentNode anzuhängen und diese mit ComponentTransform zu verschieben.
 [BildCreateParentNode][BildAppendNodes][BildCreateComponentTransform]
 Man kann übrigens im internal.json, alle Abhängigkeiten und Werte verfolgen, falls dies im Editor nicht übersichtlich sind.
+[BildInternalJsonAfterTransform]
 
 ## HTML-Datei durchgehen
 Die index.html Datei ist das Kernstück des Projektes. Hier kommt nämlich alles zusammen. In der Datei kann man den Namen, der Seite umbenennen, als auch alle Verlinkungen bearbeiten und einsehen(internal.json/CustomScript/AutoViewScript). Hier ist es auch hilfreich auf die Kommentare zu achten.
