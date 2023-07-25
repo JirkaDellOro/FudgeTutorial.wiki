@@ -116,16 +116,19 @@ Man kann übrigens im internal.json, alle Abhängigkeiten und Werte verfolgen, f
 Die index.html Datei ist das Kernstück des Projektes. Hier kommt nämlich alles zusammen. In der Datei kann man den Namen, der Seite umbenennen, als auch alle Verlinkungen bearbeiten und einsehen(internal.json/CustomScript/AutoViewScript). Hier ist es auch hilfreich auf die Kommentare zu achten.
 Falls man zum Beispiel später im Projekt Physik benötigt, ist es notwendig, die Zeile hinterher zu unkommentieren, damit diese im Projekt eingebunden wird.
 Die Fudge-Core und -Aid Library werden in der html-Datei aus dem Internet geholt. Wenn man also lokal arbeiten möchte, ist es notwendig die Library lokal anzulegen und den Pfad in der Datei zu ändern.
-Das Dialog-Element ist am Start notwendig, damit Audio-Elemente(falls man diese eingebaut hat) gestarten werden können und die Maus-Position im Browser gelocked werden kann. Man kann das also wie eine Art "Start"-Knopf sehen. 
+Das Dialog-Element ist am Start notwendig, damit Audio-Elemente(falls man diese eingebaut hat) gestarten werden können und die Maus-Position im Browser, bei Interaktion, gelocked werden kann. Man kann das also wie eine Art "Start"-Knopf sehen. 
 
 ## Autoview-Script
 Das AutoView-Script ermöglicht das Einsehen des Graphen. Dank ihm können wir uns nun frei die Szene anschauen und überprüfen.
 Folgende Tastenkürzel sind hilfreich
-| Interaction   | Function                                             |
-| ------------- |:----------------------------------------------------:|
-| left click    | setting the point of rotation                        |
-| right click   | change viewing direction from the rotation point     |
-| mouse wheel   | zoom in/out                                          |
+| Interaction                       | Function                                             |
+| ----------------------------------|:----------------------------------------------------:|
+| left click                        | setting the point of rotation                        |
+| alt + left click                  | change viewing direction from point of rotation      |
+| right click+mouse movement/right click(+shift)+Q/E/A/D   | change viewing direction from Camera viewpoint       |
+| mouse wheel/right click+W/S       | zoom in/out                                          |
+| alt + right click + mousemovement | zoom in/out                                          |
+
 
 ### Aufbau Autoview-Script
 Das Script dient lediglich nur als eine Art "Startup". Es zeigt den Graph an, welcher in der HTML-Datei angegeben wird, spielt die Sounds ab, falls welche in der Szene existieren und fügt eine Orbit Kamera hinzu.
@@ -133,8 +136,20 @@ Es wird nicht empfohlen, dieses Script zu erweitern. Stattdessen verwende die Ze
 
 
 ## Coding
-Fürs weitere Coding wird TypeScript empfohlen.
-
+### Hinweise
+* Fürs weitere Coding wird TypeScript empfohlen, um gängige Fehler die bei reinem JavaScript passieren, zu vermeiden.
+* WICHTIG: Die d.ts Datei im Subfolder @types MUSS mit der aktuellen FUDGE Version übereinstimmen, damit der TypeScript-Compiler dir die vollständige Unterstützung bieten kann
+* Im Laufe des Projektes können weitere d.ts Dateien auftauchen, um weitere Hilfestellung geben zu können(Falls du mit FUDGE-NET, etc. arbeiten möchtest).
+* die tsconfig Datei gibt dem Compiler Anweisungen, wie er deinen geschrieben Code zu kompilieren hat.
+* Zu beachten gilt, dass all dein Code beim Kompilieren in **Script.js** im Build Ordner landet.
+### Main.ts
+Im Script Ordner deines Projektes befinden sich 2 Ordner: Build und Source. im Build landet all dein kompilierter Code in Script.js.
+In diesem Script befindet sich erstmals nur die Warnung, die du immer beim Starten des Projektes in der Browserkonsole siehst.
+[BildErrorLogJS] 
+Im Source Ordner befindet sich neben der tsconfig Datei und dem @types Ordner nun 2 .ts Dateien: CustomComponentScript und Main.
+das CustomComponentScript heben wir uns für später auf. werfen wir erstmal einen Blick auf Main.ts.
+[BildMainTs]
+ 
 ## Manipulation
 
 ## Loop
