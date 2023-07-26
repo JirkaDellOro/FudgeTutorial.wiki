@@ -32,7 +32,8 @@ um den FUDGE-Editor jetzt zu öffnen, hat man folgende Möglichkeiten:
 
 ## User Interface
 Falls die Installation erfolgreich abgeschlossen wurde, sieht man jetzt ein leeres Fenster mit einer Browserkonsole.
-[Bild Editor empty]
+
+![BildEditorEmptyScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/106c0813-64b7-4913-b643-1c35768cd912)
 
 
 # Fundamentals
@@ -79,7 +80,10 @@ Dafür muss im Editor ein Knoten erstellt werden. Hinterher werden die Ressource
 
 ## Pivot
 Jeder Knoten und jede Ressource hat ihren eigenen Punkt im Koordinatensystem, um die sie sich bewegen, rotieren und skalieren lassen.
-[BildComponentAttributes]
+
+![BildComponentAttributesScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/0c155834-644b-4294-b6c5-bbd359c70e49)
+
+
 * Tipp: Man kann die Operationen über die Zahlenwerte bearbeiten, als auch per Tastenkombinationen ((translate),(rotate),(scale)) und mit der Maus im Grapheneditor bearbeiten.
 
 ## Meshes und ihre Parameter
@@ -103,12 +107,19 @@ The terrain is always 1 in size in all dimensions,fitting into the unit-cube. Re
 ## Materials
 (Shader kurze Beschreibung) Shader realisieren Oberflächeneigenschaften des 3D-Objekts, wie zum Beispiel Glanz und Mattheit, Unebenheiten, Farbe und Textur. Ohne Shader können wir das Mesh im Graph gar nicht sehen. FUDGE bietet verschiedene Shader für unterschiedliche Anwendungsfälle an.
 (Erstellen von Texturen)
-(Wie man auch externen Ressourcen einbinden und verwenden kann(Fotos,Grafiken,etc.)) Man kann auch Bilder, Grafiken oder Texturen extern in das Projekt laden und in die Shader einbinden. [BildLinkHfuToShader]
+(Wie man auch externen Ressourcen einbinden und verwenden kann(Fotos,Grafiken,etc.)) Man kann auch Bilder, Grafiken oder Texturen extern in das Projekt laden und in die Shader einbinden. 
+
+![BildLinkHfuToShaderScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/50e96955-ba1b-4969-930f-7518a2eeb3c2)
+
 
 ## Lights
-Die Szene benötigt Licht, damit man im Browser die Objekte sehen kann. Der Editor schaltet automatisch Licht ein, wenn er erkennt, dass im Graphen kein Licht existiert(Bild vom LichtIcon).
+Die Szene benötigt Licht, damit man im Browser die Objekte sehen kann. Der Editor schaltet automatisch Licht ein, wenn er erkennt, dass im Graphen kein Licht existiert.
+![BildLightIcon](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/b410d612-c167-4d74-a992-5b8f63e8c0be)
+
 Geben wir nun unserem Quader eine Licht Komponente.
-[BildCreateLight]
+
+![BildCreateLight](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/767a6e17-afa0-41cf-b64f-3623aa7c4cb1)
+
 Es gibt verschiedene Arten von ComponentLight. Wie sich die verschiedenen Arten verhalten, kann man in der FUDGE-Wiki einsehen.
 
 ## Transform
