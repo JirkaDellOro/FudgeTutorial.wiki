@@ -1,3 +1,4 @@
+
 Willkommen in der Wiki vom FudgeTutorial. Hier kannst du lernen, wie FUDGE aufgebaut ist und wie du mit seinen Funktionalitäten arbeiten kannst.
 (Welcome to the FudgeTutorial wiki!)
 
@@ -56,7 +57,7 @@ Hier kannst du auch, nach Bedarf, eigene Dateien einfügen, die du für dein Pro
 Das Projekt wurde erstellt, jedoch ist noch kein Inhalt vorhanden, um das Projekt anzuschauen. Falls du dein Projekt jetzt schon sehen möchtest, wird dir der Internetbrowser folgendes mitteilen:
 [Bild ErrorNothingHere]
 Um etwas auf dem Browser zu sehen, müssen wir nun einen Graph, ein Mesh und Material in das Projekt hinzufügen.
-[BildAblauf addGraph,addMesh,addMaterial]
+![BildAblaufCreateMesh](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/21f603d5-7e23-425a-b4ca-bd2e81428587)
 
 ## Projekt im Browser testen
 Wenn du das Projekt live im Browser testen oder auf anderen Geräten testen möchtest, kannst du dies über
