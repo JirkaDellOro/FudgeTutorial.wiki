@@ -1,4 +1,5 @@
 
+
 Willkommen in der Wiki vom FudgeTutorial. Hier kannst du lernen, wie FUDGE aufgebaut ist und wie du mit seinen Funktionalitäten arbeiten kannst.
 (Welcome to the FudgeTutorial wiki!)
 
@@ -72,7 +73,9 @@ Fürs erste, sind die Ressourcen nur vorhanden. Im Laufe des Tutorials, wird sic
 ## Graph aufbauen
 Um die erstellten Ressourcen im Browser anzusehen, müssen diese erstmal einen Knoten angehängt werden.
 Dafür muss im Editor ein Knoten erstellt werden. Hinterher werden die Ressourcen hinzugefügt.
-[BildCreateNode]+[BildAppendRessources]
+![BildCreateNodeScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/15baf0ef-a8f8-4818-883d-64b774908f04)
+![BildAppendResources](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/51a230f3-abb2-43e1-b141-0de3e7726858)
+
 
 ## Pivot
 Jeder Knoten und jede Ressource hat ihren eigenen Punkt im Koordinatensystem, um die sie sich bewegen, rotieren und skalieren lassen.
