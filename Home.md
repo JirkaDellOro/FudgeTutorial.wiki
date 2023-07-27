@@ -51,17 +51,24 @@ Gut ist es zu wissen, das Theme vom Editor kannst du nach belieben ändern oder 
 
 ![BildLinkTheme](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/b7d5389c-7bd4-4f65-95fd-7f1211c68577)
 
-Wichtig! Um Fehler frühzeitig zu erkennen und zu beobachten ist es ratsam, die Browserkonsole im Editor, als auch im Internetbrowser immer offen zu haben. Man kann auch die Meldungen von Fudge erweitern. [Bild changeBrowserConsoleSettings]
+Wichtig! Um Fehler frühzeitig zu erkennen und zu beobachten ist es ratsam, die Browserkonsole im Editor, als auch im Internetbrowser immer offen zu haben. Man kann auch die Meldungen von Fudge erweitern. 
+
+![BildChangeBrowserConsoleSettings](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/1bf8168c-844e-48e5-a252-62faa63ac8ea)
 
 ## Überblick Ordnerstruktur
 Da das Projekt lokal in deinem Ordner gespeichert ist, kannst du diese auch im Explorer einsehen. Hier werden alle Ressourcen erstellt und gespeichert, die du für dein Projekt benötigst.
-[Bild OrdnerStruktur]
+
+![OrdnerStruktur](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/eecdf856-7396-4995-b6d9-15cb96866564)
+
 Hier kannst du auch, nach Bedarf, eigene Dateien einfügen, die du für dein Projekt benötigen magst.
 
 ## Graph erstellen
 Das Projekt wurde erstellt, jedoch ist noch kein Inhalt vorhanden, um das Projekt anzuschauen. Falls du dein Projekt jetzt schon sehen möchtest, wird dir der Internetbrowser folgendes mitteilen:
-[Bild ErrorNothingHere]
+
+![BildNothingHereScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/4b561b83-d33d-4483-aecb-7df9c31d1865)
+
 Um etwas auf dem Browser zu sehen, müssen wir nun einen Graph, ein Mesh und Material in das Projekt hinzufügen.
+
 ![BildAblaufCreateMesh](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/21f603d5-7e23-425a-b4ca-bd2e81428587)
 
 ## Projekt im Browser testen
@@ -72,7 +79,9 @@ Wenn du das Projekt live im Browser testen oder auf anderen Geräten testen möc
 
 ## JSON Überblick
 Im internal.json siehst du alle Ressourcen, die man im Laufe des Projektes erstellt hat, welche Attribute sie verfügen und wie sich zueinander verhalten. 
-[BildInternalJSON]
+
+![BildAufbauJSON](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/0722d4b7-635b-4989-bac3-f47007967c10)
+
 Fürs erste, sind die Ressourcen nur vorhanden. Im Laufe des Tutorials, wird sich die Datei stets verändern und erweitern, da wir neue Objekte hinzufügen und vorhandene miteinander verbinden. 
 ## Graph aufbauen
 Um die erstellten Ressourcen im Browser anzusehen, müssen diese erstmal einen Knoten angehängt werden.
@@ -108,9 +117,9 @@ The terrain is always 1 in size in all dimensions,fitting into the unit-cube. Re
 (Hier verweisen dass man bei Polygone mit der Tastenkombination alt+shift+arrowDown/Up Vertices hinzufügen kann)
 
 ## Materials
-(Shader kurze Beschreibung) Shader realisieren Oberflächeneigenschaften des 3D-Objekts, wie zum Beispiel Glanz und Mattheit, Unebenheiten, Farbe und Textur. Ohne Shader können wir das Mesh im Graph gar nicht sehen. FUDGE bietet verschiedene Shader für unterschiedliche Anwendungsfälle an.
+Shader realisieren Oberflächeneigenschaften des 3D-Objekts, wie zum Beispiel Glanz und Mattheit, Unebenheiten, Farbe und Textur. Ohne Shader können wir das Mesh im Graph gar nicht sehen. FUDGE bietet verschiedene Shader für unterschiedliche Anwendungsfälle an.
 (Erstellen von Texturen)
-(Wie man auch externen Ressourcen einbinden und verwenden kann(Fotos,Grafiken,etc.)) Man kann auch Bilder, Grafiken oder Texturen extern in das Projekt laden und in die Shader einbinden. 
+Man kann auch Bilder, Grafiken oder Texturen extern in das Projekt laden und in die Shader einbinden. 
 
 ![BildLinkHfuToShaderScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/50e96955-ba1b-4969-930f-7518a2eeb3c2)
 
