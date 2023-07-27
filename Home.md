@@ -45,9 +45,12 @@ Um ein neues Projekt in FUDGE zu starten, geht man unter Project - New , und wä
 ## Überblick Editor
 Ist das Projekt erstellt, kann man nun die Tabs für das editieren des Projektes öffnen. die Tabs lassen sich beliebig schließen und öffnen lassen, als auch beliebig im Fenster verschieben. Dies ermöglicht es deine Arbeitsumgebung nach eigenen Belieben zu gestalten.
 
-[BildExampleEditorAufbau]
+![BildEditorAufbauExampleScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/bb2671fb-e08a-476c-b042-f707c5a9d483)
 
-Gut ist es zu wissen, das Theme vom Editor kannst du nach belieben ändern oder sogar selber eins gestalten. Gehe dabei unter HTML - Fudge.html und kommentiere das gewünschte Theme um oder lege ein neues Stylesheet an und binde es dann dort ein [BildLinkTheme].
+Gut ist es zu wissen, das Theme vom Editor kannst du nach belieben ändern oder sogar selber eins gestalten. Gehe dabei unter HTML - Fudge.html und kommentiere das gewünschte Theme um oder lege ein neues Stylesheet an und binde es dann dort ein.
+
+![BildLinkTheme](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/b7d5389c-7bd4-4f65-95fd-7f1211c68577)
+
 Wichtig! Um Fehler frühzeitig zu erkennen und zu beobachten ist es ratsam, die Browserkonsole im Editor, als auch im Internetbrowser immer offen zu haben. Man kann auch die Meldungen von Fudge erweitern. [Bild changeBrowserConsoleSettings]
 
 ## Überblick Ordnerstruktur
@@ -84,7 +87,7 @@ Jeder Knoten und jede Ressource hat ihren eigenen Punkt im Koordinatensystem, um
 ![BildComponentAttributesScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/0c155834-644b-4294-b6c5-bbd359c70e49)
 
 
-* Tipp: Man kann die Operationen über die Zahlenwerte bearbeiten, als auch per Tastenkombinationen ((translate),(rotate),(scale)) und mit der Maus im Grapheneditor bearbeiten.
+* Tipp: Man kann die Operationen über die Zahlenwerte bearbeiten, als auch per Tastenkombinationen ((translate(X,Y,Z+Mouse move)),(rotate),(scale)) und mit der Maus im Grapheneditor bearbeiten.
 
 ## Meshes und ihre Parameter
 FUDGE bietet dir verschiedene Meshes an, die du für dein Projekt verwenden kannst.
