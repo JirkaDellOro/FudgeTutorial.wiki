@@ -121,8 +121,7 @@ Shader realisieren Oberflächeneigenschaften des 3D-Objekts, wie zum Beispiel Gl
 (Erstellen von Texturen)
 Man kann auch Bilder, Grafiken oder Texturen extern in das Projekt laden und in die Shader einbinden. 
 
-![BildLinkHfuToShaderScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/50e96955-ba1b-4969-930f-7518a2eeb3c2)
-
+![BildLinkHfuToShader](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/c36e099b-501d-4199-890a-dfa625adf08b)
 
 ## Lights
 Die Szene benötigt Licht, damit man im Browser die Objekte sehen kann. Der Editor schaltet automatisch Licht ein, wenn er erkennt, dass im Graphen kein Licht existiert.
@@ -136,7 +135,9 @@ Es gibt verschiedene Arten von ComponentLight. Wie sich die verschiedenen Arten 
 
 ## Transform
 Wenn man ein Objekt mit verschiedenen Meshes verschieben möchte, muss man jedes einzelne Mesh nacheinander bewegen. das ist natürlich mühselig. Der einfache Weg ist es, die Nodes als Children an ein ParentNode anzuhängen und diese mit ComponentTransform zu verschieben.
-[BildCreateParentNode][BildAppendNodes][BildCreateComponentTransform]
+
+![BildCreateParentAndTransformCompScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/4d11ff23-3868-4a6f-8383-447229d288b1)
+
 Man kann übrigens im internal.json, alle Abhängigkeiten und Werte verfolgen, falls dies im Editor nicht übersichtlich sind.
 [BildInternalJsonAfterTransform]
 
