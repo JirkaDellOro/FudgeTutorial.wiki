@@ -174,10 +174,36 @@ Es wird nicht empfohlen, dieses Script zu erweitern. Stattdessen verwende die Ze
 ### Main.ts
 Im Script Ordner deines Projektes befinden sich 2 Ordner: Build und Source. im Build landet all dein kompilierter Code in Script.js.
 In diesem Script befindet sich erstmals nur die Warnung, die du immer beim Starten des Projektes in der Browserkonsole siehst.
-[BildErrorLogJS] 
+
+![BildErrorLogJSScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/8e1be273-7a9b-41eb-9bb9-0acada6104c9)
+
 Im Source Ordner befindet sich neben der tsconfig Datei und dem @types Ordner nun 2 .ts Dateien: CustomComponentScript und Main.
 das CustomComponentScript heben wir uns für später auf. werfen wir erstmal einen Blick auf Main.ts.
-[BildMainTs]
+
+```
+namespace Script {
+  import ƒ = FudgeCore;
+  ƒ.Debug.info("Main Program Template running!");
+
+  let viewport: ƒ.Viewport;
+  document.addEventListener("interactiveViewportStarted", <EventListener>start);
+
+  function start(_event: CustomEvent): void {
+    viewport = _event.detail;
+
+    ƒ.Loop.addEventListener(ƒ.EVENT.LOOP_FRAME, update);
+    // ƒ.Loop.start();  // start the game loop to continously draw the viewport, update the audiosystem and drive the physics i/a
+  }
+
+  function update(_event: Event): void {
+    // ƒ.Physics.simulate();  // if physics is included and used
+    viewport.draw();
+    ƒ.AudioManager.default.update();
+  }
+}
+
+```
+
 Fürs erste steht da nicht viel drin. Wie wir dann mit Loop/Update arbeiten, wird in den folgenden Kapitel erklärt. Schauen wir erstmal, dass wir die Warnung aus der Konsole loswerden. Dafür builden wir einfach Main.ts das erste mal über die Entwicklungsumgebung(VSCode = CTRL+Shift+B - npm:build task).
 Nachdem dies abgeschlossen ist, sollte die Script.js Datei so aussehen:
 [BildScriptJsAfter]
