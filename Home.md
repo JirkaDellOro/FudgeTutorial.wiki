@@ -138,8 +138,8 @@ Wenn man ein Objekt mit verschiedenen Meshes verschieben möchte, muss man jedes
 
 ![BildCreateParentAndTransformCompScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/4d11ff23-3868-4a6f-8383-447229d288b1)
 
-Man kann übrigens im internal.json, alle Abhängigkeiten und Werte verfolgen, falls dies im Editor nicht übersichtlich sind.
-[BildInternalJsonAfterTransform]
+In der internal.json Datei kann man alle Objekte einsehen, wie diese aufgebaut sind, welche Materialien sie haben und wie sie untereinander verbunden sind. 
+(Die ganze json Datei einzubinden wäre zu groß, soll ich da einfach n teil von Code nehmen und zeigen wie genau diese aufgebaut ist?)
 
 ## HTML-Datei durchgehen
 Die index.html Datei ist das Kernstück des Projektes. Hier kommt nämlich alles zusammen. In der Datei kann man den Namen, der Seite umbenennen, als auch alle Verlinkungen bearbeiten und einsehen(internal.json/CustomScript/AutoViewScript). Hier ist es auch hilfreich auf die Kommentare zu achten.
