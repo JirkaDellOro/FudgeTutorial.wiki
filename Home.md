@@ -43,7 +43,7 @@ Hier erklären wir die ersten Schritte in FUDGE und wie alles aufgebaut ist, um 
 Um ein neues Projekt in FUDGE zu starten, geht man unter Project - New , und wählt den Ordner eurer Wahl aus. Der Editor wird dort alle Daten erstellen, du für dein Projekt benötigst, sowie alle Veränderungen vornehmen, die du im Projekt unternommen hast.
 
 ## Überblick Editor
-Ist das Projekt erstellt, kann man nun die Tabs für das editieren des Projektes öffnen. die Tabs lassen sich beliebig schließen und öffnen lassen, als auch beliebig im Fenster verschieben. Dies ermöglicht es deine Arbeitsumgebung nach eigenen Belieben zu gestalten.
+Ist das Projekt erstellt, kann man nun die Tabs für das editieren des Projektes öffnen. Im Project-Tab kannst du neue Projekte erstellen, vorhandene laden und dein derzeitiges speichern. Im Edit-Tab kannst du alle Tabs einsehen, die du für deine Arbeit verwenden kannst. diese Tabs lassen sich beliebig schließen und öffnen lassen, als auch beliebig im Fenster verschieben. Dies ermöglicht es deine Arbeitsumgebung nach eigenen Belieben zu gestalten. Im Debug-Tab kannst du die Browserkonsole öffnen, falls du die mal aus versehen geschlossen hast oder das Fenster im Vollbild anzeigen lassen. 
 
 ![BildEditorAufbauExampleScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/bb2671fb-e08a-476c-b042-f707c5a9d483)
 
