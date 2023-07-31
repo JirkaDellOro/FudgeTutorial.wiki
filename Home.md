@@ -51,7 +51,7 @@ Gut ist es zu wissen, das Theme vom Editor kannst du nach belieben ändern oder 
 
 ![BildLinkTheme](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/b7d5389c-7bd4-4f65-95fd-7f1211c68577)
 
-Wichtig! Um Fehler frühzeitig zu erkennen und zu beobachten ist es ratsam, die Browserkonsole im Editor, als auch im Internetbrowser immer offen zu haben. Man kann auch die Meldungen von Fudge erweitern. 
+Wichtig! Um Fehler frühzeitig zu erkennen und zu beobachten ist es ratsam, die Browserkonsole im Editor, als auch im Internetbrowser immer offen zu haben. Man kann auch die Meldungen von Fudge erweitern, indem man in der Browserkonsole die Meldungen erweitert. 
 
 ![BildChangeBrowserConsoleSettings](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/1bf8168c-844e-48e5-a252-62faa63ac8ea)
 
@@ -60,10 +60,10 @@ Da das Projekt lokal in deinem Ordner gespeichert ist, kannst du diese auch im E
 
 ![OrdnerStruktur](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/eecdf856-7396-4995-b6d9-15cb96866564)
 
-Hier kannst du auch, nach Bedarf, eigene Dateien einfügen, die du für dein Projekt benötigen magst.
+Hier kannst du auch, nach Bedarf, eigene Bilder, Grafiken, Models einfügen, die du für dein Projekt benötigen magst. Lege am besten für externe Daten einen neuen Ordner an, um die Übersicht zu behalten.
 
 ## Graph erstellen
-Das Projekt wurde erstellt, jedoch ist noch kein Inhalt vorhanden, um das Projekt anzuschauen. Falls du dein Projekt jetzt schon sehen möchtest, wird dir der Internetbrowser folgendes mitteilen:
+Das Projekt wurde erstellt, jedoch ist noch kein Inhalt vorhanden, um das Projekt anzuschauen. Falls du dein Projekt jetzt schon sehen möchtest, wird dir der Internetbrowser folgende Fehlermeldung mitteilen:
 
 ![BildNothingHereScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/4b561b83-d33d-4483-aecb-7df9c31d1865)
 
@@ -73,7 +73,7 @@ Um etwas auf dem Browser zu sehen, müssen wir nun einen Graph, ein Mesh und Mat
 
 ## Projekt im Browser testen
 Wenn du das Projekt live im Browser testen oder auf anderen Geräten testen möchtest, kannst du dies über
-* LiveServer Plugin, welches VSC zur Verfügung stellt
+* LiveServer Plugin, welches VSC zur Verfügung stellt. 
 * localhost
 * GitHub Pages, wo du dein Projekt auf GitHub hochlädst
 
@@ -81,6 +81,8 @@ Wenn du das Projekt live im Browser testen oder auf anderen Geräten testen möc
 Im internal.json siehst du alle Ressourcen, die man im Laufe des Projektes erstellt hat, welche Attribute sie verfügen und wie sich zueinander verhalten. 
 
 ![BildAufbauJSON](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/0722d4b7-635b-4989-bac3-f47007967c10)
+
+
 
 Fürs erste, sind die Ressourcen nur vorhanden. Im Laufe des Tutorials, wird sich die Datei stets verändern und erweitern, da wir neue Objekte hinzufügen und vorhandene miteinander verbinden. 
 ## Graph aufbauen
