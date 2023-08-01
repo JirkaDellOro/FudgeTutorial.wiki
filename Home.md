@@ -67,7 +67,7 @@ Das Projekt wurde erstellt, jedoch ist noch kein Inhalt vorhanden, um das Projek
 
 ![BildNothingHereScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/4b561b83-d33d-4483-aecb-7df9c31d1865)
 
-Um etwas auf dem Browser zu sehen, müssen wir nun einen Graph, ein Mesh und Material in das Projekt hinzufügen. Um dies zu tun, rechtsklickt man auf Internal und befolgt die Schritte auf dem folgenden Bild:
+Um etwas auf dem Browser zu sehen, müssen wir nun einen Graph, ein Mesh und Material in das Projekt hinzufügen. Um dies zu tun, rechtsklickt man auf Internal im Editor und befolgt die Schritte auf dem folgenden Bild:
 
 ![BildAblaufCreateMesh](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/21f603d5-7e23-425a-b4ca-bd2e81428587)
 
@@ -78,11 +78,12 @@ Wenn du das Projekt live im Browser testen oder auf anderen Geräten testen möc
 * GitHub Pages, wo du dein Projekt auf GitHub hochlädst
 
 ## JSON Überblick
-Wenn du auf deiner Entwicklungsumgebung die internal.json Datei anschaust, wirst du alle Ressourcen sehen, die FUDGE im Laufe des Projektes erstellt hat, welche Attribute sie verfügen und wie sich zueinander verhalten. 
+Wenn du auf deiner Entwicklungsumgebung die internal.json Datei anschaust, wirst du alle Ressourcen sehen, die FUDGE im Laufe des Projektes erstellt hat, welche Attribute sie verfügen und wie sich zueinander verhalten. Hier siehst du den Graph, das Mesh und das Material, welche du im vorherigen Schritt erstellt hast.
 
 ![BildAufbauJSON](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/0722d4b7-635b-4989-bac3-f47007967c10)
 
 Fürs erste, sind die Ressourcen nur vorhanden. Im Laufe des Tutorials, wird sich die Datei stets verändern und erweitern, da wir neue Objekte hinzufügen und vorhandene miteinander verbinden. 
+
 ## Graph aufbauen
 Um die erstellten Ressourcen im Browser anzusehen, müssen diese erstmal einen Knoten angehängt werden. 
 Dafür muss im Editor ein Knoten erstellt werden. Wenn man den Graphen in den Editor reinzieht, erstellt dieser selbst einen Knoten. Für die restlichen Komponenten, muss man selbst einen Knoten erstellen und die Ressourcen anhängen.
