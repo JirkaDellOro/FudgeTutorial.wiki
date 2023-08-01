@@ -135,7 +135,7 @@ Geben wir nun unserem Quader eine Licht Komponente. Dafür wählen wir den Node 
 
 ![BildCreateLight](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/767a6e17-afa0-41cf-b64f-3623aa7c4cb1)
 
-Es gibt verschiedene Arten von ComponentLight. Wie sich die verschiedenen Arten verhalten, kann man in der FUDGE-Wiki einsehen.
+Es gibt verschiedene Arten von ComponentLight. neben den Typen, kann man auch die Farbe des Lichtes, sowie die Größe und Richtung des Lichtes verändern. Wie sich die verschiedenen Arten verhalten, kann man in der FUDGE-Wiki einsehen.
 
 ## Transform
 Wenn man ein Objekt mit verschiedenen Meshes verschieben möchte, muss man jedes einzelne Mesh nacheinander bewegen. das ist natürlich mühselig. Der einfache Weg ist es, die Nodes als Children an ein ParentNode anzuhängen und diese mit ComponentTransform zu verschieben.
@@ -218,6 +218,8 @@ Nachdem dies abgeschlossen ist, sollte die Script.js Datei so aussehen:
 
 ## Loop
 
+The loop, also game-loop, is the heart of applications that rely on frequent rendering of scenes to create moving visuals. That is not the case for all games, but many. The loop dispatches a LOOP_FRAME event with every beat to all registered consumers. The desired framerate is adjustable and can be based on different time instances. The default setup is tying the framerate to the browsers animation-request functionality and base the timing on Time.game.
+
 ## Events
 
 ## Arten von Manipulation
@@ -229,5 +231,7 @@ Nachdem dies abgeschlossen ist, sollte die Script.js Datei so aussehen:
 ## Control
 
 ## Time
+
+FUDGE supports multiple and scalable times. Mostly used are the built in game-time and real-time. Realtime is the time of the system running FUDGE and cannot be manipulated. The game-time on the other hand may be slowed down or sped up, set or reset. All time dependent functionality referring to game-time thus reacts accordingly. Creators may define more time-instances as desired. The class Time is a fundamental class to use in FUDGE.
 
 ## Audio
