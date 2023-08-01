@@ -86,9 +86,11 @@ Fürs erste, sind die Ressourcen nur vorhanden. Im Laufe des Tutorials, wird sic
 
 ## Graph aufbauen
 Um die erstellten Ressourcen im Browser anzusehen, müssen diese erstmal einen Knoten angehängt werden. 
-Dafür muss im Editor ein Knoten erstellt werden. Wenn man den Graphen in den Editor reinzieht, erstellt dieser selbst einen Knoten. Für die restlichen Komponenten, muss man selbst einen Knoten erstellen und die Ressourcen anhängen.
+Dafür muss im Editor ein Knoten erstellt werden. Wenn man den Graphen in den Editor reinzieht, erstellt dieser selbst einen Knoten.
 
 ![BildCreateNodeScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/15baf0ef-a8f8-4818-883d-64b774908f04)
+
+Für die restlichen Komponenten, muss man selbst einen Knoten erstellen und die Ressourcen anhängen. Dies kann man per Drag&Drop tun. Zuerst das Mesh, dann das Material. Man kann auch alternativ per rechtsklick- add Component - ComponentMesh/ComponentMaterial die Komponenten erstellen und denen dann die gewünschten Ressourcen vom Internal-Tab anhängen.
 ![BildAppendResources](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/51a230f3-abb2-43e1-b141-0de3e7726858)
 
 
