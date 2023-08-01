@@ -78,11 +78,9 @@ Wenn du das Projekt live im Browser testen oder auf anderen Geräten testen möc
 * GitHub Pages, wo du dein Projekt auf GitHub hochlädst
 
 ## JSON Überblick
-Im internal.json siehst du alle Ressourcen, die man im Laufe des Projektes erstellt hat, welche Attribute sie verfügen und wie sich zueinander verhalten. 
+Wenn du auf deiner Entwicklungsumgebung die internal.json Datei anschaust, wirst du alle Ressourcen sehen, die FUDGE im Laufe des Projektes erstellt hat, welche Attribute sie verfügen und wie sich zueinander verhalten. 
 
 ![BildAufbauJSON](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/0722d4b7-635b-4989-bac3-f47007967c10)
-
-
 
 Fürs erste, sind die Ressourcen nur vorhanden. Im Laufe des Tutorials, wird sich die Datei stets verändern und erweitern, da wir neue Objekte hinzufügen und vorhandene miteinander verbinden. 
 ## Graph aufbauen
