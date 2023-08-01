@@ -67,7 +67,7 @@ Das Projekt wurde erstellt, jedoch ist noch kein Inhalt vorhanden, um das Projek
 
 ![BildNothingHereScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/4b561b83-d33d-4483-aecb-7df9c31d1865)
 
-Um etwas auf dem Browser zu sehen, müssen wir nun einen Graph, ein Mesh und Material in das Projekt hinzufügen.
+Um etwas auf dem Browser zu sehen, müssen wir nun einen Graph, ein Mesh und Material in das Projekt hinzufügen. Um dies zu tun, rechtsklickt man auf Internal und befolgt die Schritte auf dem folgenden Bild:
 
 ![BildAblaufCreateMesh](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/21f603d5-7e23-425a-b4ca-bd2e81428587)
 
