@@ -151,8 +151,8 @@ Die Fudge-Core und -Aid Library werden in der html-Datei aus dem Internet geholt
 Das Dialog-Element ist am Start notwendig, damit Audio-Elemente(falls man diese eingebaut hat) gestarten werden können und die Maus-Position im Browser, bei Interaktion, gelocked werden kann. Man kann das also wie eine Art "Start"-Knopf sehen. 
 
 ## Autoview-Script
-Das AutoView-Script ermöglicht das Einsehen des Graphen. Dank ihm können wir uns nun frei die Szene anschauen und überprüfen.
-Folgende Tastenkürzel sind hilfreich
+Das AutoView-Script ermöglicht das Einsehen des Graphen im Internetbrowser. Da wir selber im Projekt noch keine Kamera aufgebaut haben, stellt das Skript selbst eine Orbit-Kamera in die Szene, wirft den Graphen auf das Canvas-Element im Browser und gibt uns somit die Möglichkeit, unser Projekt live zu begutachten.
+Folgende Tastenkürzel sind hilfreich für die Navigation im AutoView:
 | Interaction                       | Function                                             |
 | ----------------------------------|:----------------------------------------------------:|
 | left click                        | setting the point of rotation                        |
