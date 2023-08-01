@@ -139,8 +139,11 @@ Es gibt verschiedene Arten von ComponentLight. Wie sich die verschiedenen Arten 
 
 ## Transform
 Wenn man ein Objekt mit verschiedenen Meshes verschieben möchte, muss man jedes einzelne Mesh nacheinander bewegen. das ist natürlich mühselig. Der einfache Weg ist es, die Nodes als Children an ein ParentNode anzuhängen und diese mit ComponentTransform zu verschieben.
+Erstelle hierfür einen neuen Node und ziehe die Nodes rein, die du gemeinsam verschieben möchtest. Diese werden die Children sein. Zu guter Letzt fügt man dem ParentNode die Komponente ComponentTransform hinzu.
 
 ![BildCreateParentAndTransformCompScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/4d11ff23-3868-4a6f-8383-447229d288b1)
+
+Jetzt kann man über dem Parent, alle Children über die Komponente zusammen bewegen, skalieren und rotieren.
 
 In der internal.json Datei kann man alle Objekte einsehen, wie diese aufgebaut sind, welche Materialien sie haben und wie sie untereinander verbunden sind. 
 (Die ganze json Datei einzubinden wäre zu groß, soll ich da einfach n teil von Code nehmen und zeigen wie genau diese aufgebaut ist?)
