@@ -86,14 +86,15 @@ Im internal.json siehst du alle Ressourcen, die man im Laufe des Projektes erste
 
 Fürs erste, sind die Ressourcen nur vorhanden. Im Laufe des Tutorials, wird sich die Datei stets verändern und erweitern, da wir neue Objekte hinzufügen und vorhandene miteinander verbinden. 
 ## Graph aufbauen
-Um die erstellten Ressourcen im Browser anzusehen, müssen diese erstmal einen Knoten angehängt werden.
-Dafür muss im Editor ein Knoten erstellt werden. Hinterher werden die Ressourcen hinzugefügt.
+Um die erstellten Ressourcen im Browser anzusehen, müssen diese erstmal einen Knoten angehängt werden. 
+Dafür muss im Editor ein Knoten erstellt werden. Wenn man den Graphen in den Editor reinzieht, erstellt dieser selbst einen Knoten. Für die restlichen Komponenten, muss man selbst einen Knoten erstellen und die Ressourcen anhängen.
+
 ![BildCreateNodeScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/15baf0ef-a8f8-4818-883d-64b774908f04)
 ![BildAppendResources](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/51a230f3-abb2-43e1-b141-0de3e7726858)
 
 
 ## Pivot
-Jeder Knoten und jede Ressource hat ihren eigenen Punkt im Koordinatensystem, um die sie sich bewegen, rotieren und skalieren lassen.
+Jeder Knoten und jede Ressource hat ihren eigenen Punkt(Pivot) im Koordinatensystem. Um diesen Punkt lassen die sich bewegen, rotieren und skalieren.
 
 ![BildComponentAttributesScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/0c155834-644b-4294-b6c5-bbd359c70e49)
 
@@ -120,8 +121,8 @@ The terrain is always 1 in size in all dimensions,fitting into the unit-cube. Re
 
 ## Materials
 Shader realisieren Oberflächeneigenschaften des 3D-Objekts, wie zum Beispiel Glanz und Mattheit, Unebenheiten, Farbe und Textur. Ohne Shader können wir das Mesh im Graph gar nicht sehen. FUDGE bietet verschiedene Shader für unterschiedliche Anwendungsfälle an.
-(Erstellen von Texturen)
-Man kann auch Bilder, Grafiken oder Texturen extern in das Projekt laden und in die Shader einbinden. 
+
+Man kann auch Bilder, Grafiken oder Texturen extern in das Projekt laden und in die Shader einbinden. Dafür legt man im Projekt einen neuen Ordner an, fügt ein Bild ein, bindet diese an eine Komponente und hängt es im Anschluss an das Mesh. 
 
 ![BildLinkHfuToShader](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/c36e099b-501d-4199-890a-dfa625adf08b)
 
