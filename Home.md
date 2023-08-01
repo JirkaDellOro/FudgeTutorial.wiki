@@ -129,7 +129,7 @@ Man kann auch Bilder, Grafiken oder Texturen extern in das Projekt laden und in 
 Die Szene benötigt Licht, damit man im Browser die Objekte sehen kann. Der Editor schaltet automatisch Licht ein, wenn er erkennt, dass im Graphen kein Licht existiert.
 ![BildLightIcon](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/b410d612-c167-4d74-a992-5b8f63e8c0be)
 
-Geben wir nun unserem Quader eine Licht Komponente.
+Geben wir nun unserem Quader eine Licht Komponente. Dafür wählen wir den Node aus, wo der Quader ist und rechtsklicken auf den Components-Tab im Editor. Daraufhin auf addComponents -> LightComponent um die Komponente dem Node hinzuzufügen.
 
 ![BildCreateLight](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/767a6e17-afa0-41cf-b64f-3623aa7c4cb1)
 
