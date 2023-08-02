@@ -46,23 +46,23 @@ Once the project is created, you can now open the tabs for editing the project. 
 
 ![BildEditorAufbauExampleScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/bb2671fb-e08a-476c-b042-f707c5a9d483)
 
-Gut ist es zu wissen, das Theme vom Editor kannst du nach belieben ändern oder sogar selber eins gestalten. Gehe dabei unter HTML - Fudge.html und kommentiere das gewünschte Theme um oder lege ein neues Stylesheet an und binde es dann dort ein.
+It is good to know that you can change the theme of the editor as you like or even design one yourself. Go to HTML - Fudge.html and comment the desired theme or create a new stylesheet and include it there.
 
 ![BildLinkTheme](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/b7d5389c-7bd4-4f65-95fd-7f1211c68577)
 
-Wichtig! Um Fehler frühzeitig zu erkennen und zu beobachten ist es ratsam, die Browserkonsole im Editor, als auch im Internetbrowser immer offen zu haben. Man kann auch die Meldungen von Fudge erweitern, indem man in der Browserkonsole die Meldungen erweitert. 
+Important! In order to detect and monitor errors at an early stage, it is advisable to always have the browser console open in the editor as well as in the Internet browser. You can also expand the messages of Fudge by expanding the messages in the browser console. 
 
 ![BildChangeBrowserConsoleSettings](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/1bf8168c-844e-48e5-a252-62faa63ac8ea)
 
-## Überblick Ordnerstruktur
-Da das Projekt lokal in deinem Ordner gespeichert ist, kannst du diese auch im Explorer einsehen. Hier werden alle Ressourcen erstellt und gespeichert, die du für dein Projekt benötigst.
+## Overview folder structure
+Since the project is stored locally in your folder, you can also view them in Explorer. This is where all the resources you need for your project are created and stored.
 
 ![OrdnerStruktur](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/eecdf856-7396-4995-b6d9-15cb96866564)
 
-Hier kannst du auch, nach Bedarf, eigene Bilder, Grafiken, Models einfügen, die du für dein Projekt benötigen magst. Lege am besten für externe Daten einen neuen Ordner an, um die Übersicht zu behalten.
+Here you can also add your own images, graphics, models that you may need for your project. It is best to create a new folder for external data to keep the overview.
 
-## Graph erstellen
-Das Projekt wurde erstellt, jedoch ist noch kein Inhalt vorhanden, um das Projekt anzuschauen. Falls du dein Projekt jetzt schon sehen möchtest, wird dir der Internetbrowser folgende Fehlermeldung mitteilen:
+## Create Graph
+The project has been created, but there is no content to view it yet. If you want to view your project right now, the internet browser will give you the following error message:
 
 ![BildNothingHereScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/4b561b83-d33d-4483-aecb-7df9c31d1865)
 
