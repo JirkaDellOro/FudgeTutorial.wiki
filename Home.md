@@ -23,11 +23,11 @@ Once this is done, follow the steps below:
 * Install the needed modules via ` npm install --omit=dev `  in the terminal in the folder where FUDGE is included or just run the install.bat(Windows only).
 If the repository has been cloned, you can skip the first step.
 
-## Editor starten
-um den FUDGE-Editor jetzt zu öffnen, hat man folgende Möglichkeiten:
-* gebe electron Editor/Electron im Terminal ein
-* alternativ kann man auch npm run-script run verwenden
-* verwendet die FUDGE.bat datei im Ordner (nur Windows)
+## Start editor
+to open the FUDGE editor now, you have the following options:
+* type electron ` editor/electron ` in the terminal
+* alternatively you can use ` npm run-script run `
+* use the FUDGE.bat file in the folder (Windows only)
 
 ## User Interface
 If the installation was completed successfully, you will now see an empty window with a browser console.
