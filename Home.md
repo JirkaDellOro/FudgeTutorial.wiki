@@ -1,28 +1,27 @@
 
 
-Willkommen in der Wiki vom FudgeTutorial. Hier kannst du lernen, wie FUDGE aufgebaut ist und wie du mit seinen Funktionalitäten arbeiten kannst.
-(Welcome to the FudgeTutorial wiki!)
+Welcome to the FudgeTutorial wiki. Here you can learn how FUDGE is built and how to work with its functionalities.
 
 # Getting started
 
-Zu aller erst muss das Arbeitsumfeld aufgebaut werden. Hier wird gezeigt, wie du das FUDGE-Repository auf deinem Umfeld installierst und die ersten Blicke auf den FUDGE-Editor
+First of all, you need to set up the working environment. Here we will show you how to install the FUDGE repository on your environment and get the first glimpse of the FUDGE editor.
 
-## Erstellen eines GitHub Accounts
+## create a GitHub account
 
-dies ist optional, da du auch ohne Konto in der Lage bist, das Repository lokal herunterzuladen. Beachte jedoch, dass kommende Änderung an der Engine nicht übernommen werden und du somit neue Versionen manuell neu runterladen musst.
+this is optional, as you will be able to download the repository locally even without an account. Note, however, that upcoming changes to the engine will not be applied and you will have to manually re-download new versions.
 
-## FUDGE-Repository herunterladen/clonen
-Das FUDGE-Repository über Code -> Clone oder via GitHub Desktop öffnen und das Repository darüber clonen. Wie vorhin schon erwähnt, kann man das Repository einfach als ZIP lokal auf die Arbeitsumgebung herunterladen.
+## download/clone FUDGE-Repository 
+Open the FUDGE repository via Code -> Clone or via GitHub Desktop and clone the repository. As mentioned earlier, you can simply download the repository as a ZIP locally to your working environment.
 
-## FUDGE installieren
-Um FUDGE installieren zu können, muss man sicherstellen, dass man neben den lokalen Dateien, noch folgendes installiert hat:
-* Nodejs - wird benötigt um FUDGE zu installieren und zum Laufen zu bringen. Befolge die Installation auf https://nodejs.org/en
-* TypeScript - Dies ist optional, wird aber empfohlen um CustomScripts in FUDGE zu schreiben. Um global TypeScript zu installieren im Terminal npm install -g typescript eingeben. Alternativ, kann man auch JavaScript verwenden, um die Scripts zu schreiben.
+## install FUDGE
+In order to install FUDGE, you need to make sure that you have the following installed in addition to the local files:
+* Nodejs - needed to install FUDGE and get it running. Follow the installation procedure at https://nodejs.org/en
+* TypeScript - This is optional, but recommended to write custom scripts in FUDGE. To install TypeScript globally, type npm install -g typescript in the terminal. Alternatively, you can use JavaScript to write the scripts.
 
-Ist dies erledigt, befolge nun folgende Schritte:
-* Die ZIP-Datei in den gewünschten Ordner entpacken
-* Installiere die benötigten Module via npm install --omit=dev im Terminal in dem Ordner, wo FUDGE enthalten ist oder einfacher die install.bat(nur Windows) laufen lassen.
-Wenn das Repository geklont wurde, kann man den ersten Schritt überspringen.
+Once this is done, follow the steps below:
+* Extract the ZIP file into the desired folder.
+* Install the needed modules via ` npm install --omit=dev `  in the terminal in the folder where FUDGE is included or just run the install.bat(Windows only).
+If the repository has been cloned, you can skip the first step.
 
 ## Editor starten
 um den FUDGE-Editor jetzt zu öffnen, hat man folgende Möglichkeiten:
@@ -31,19 +30,19 @@ um den FUDGE-Editor jetzt zu öffnen, hat man folgende Möglichkeiten:
 * verwendet die FUDGE.bat datei im Ordner (nur Windows)
 
 ## User Interface
-Falls die Installation erfolgreich abgeschlossen wurde, sieht man jetzt ein leeres Fenster mit einer Browserkonsole.
+If the installation was completed successfully, you will now see an empty window with a browser console.
 
 ![BildEditorEmptyScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/106c0813-64b7-4913-b643-1c35768cd912)
 
 
 # Fundamentals
-Hier erklären wir die ersten Schritte in FUDGE und wie alles aufgebaut ist, um dir deinen Einstieg in die Engine zu vereinfachen, falls es noch Fragen nach dem Tutorial geben sollte, zögere nicht ein Issue zu schreiben, oder im Discord im Spiellabor nach Hilfe zu rufen.
+Here we will explain the first steps in FUDGE and how everything is set up to help you get started with the engine, if there are any questions after the tutorial, don't hesitate to post an issue or call for help in Discord in the game lab.
 
-## Erstellen eines neuen Projektes
-Um ein neues Projekt in FUDGE zu starten, geht man unter Project - New , und wählt den Ordner eurer Wahl aus. Der Editor wird dort alle Daten erstellen, du für dein Projekt benötigst, sowie alle Veränderungen vornehmen, die du im Projekt unternommen hast.
+## Creating a new project
+To start a new project in FUDGE, go to Project - New , and select the folder of your choice. The editor will create all the data you need for your project there, as well as make any changes you have made to the project.
 
-## Überblick Editor
-Ist das Projekt erstellt, kann man nun die Tabs für das editieren des Projektes öffnen. Im Project-Tab kannst du neue Projekte erstellen, vorhandene laden und dein derzeitiges speichern. Im Edit-Tab kannst du alle Tabs einsehen, die du für deine Arbeit verwenden kannst. diese Tabs lassen sich beliebig schließen und öffnen lassen, als auch beliebig im Fenster verschieben. Dies ermöglicht es deine Arbeitsumgebung nach eigenen Belieben zu gestalten. Im Debug-Tab kannst du die Browserkonsole öffnen, falls du die mal aus versehen geschlossen hast oder das Fenster im Vollbild anzeigen lassen. 
+## Overview Editor
+Once the project is created, you can now open the tabs for editing the project. In the Project tab you can create new projects, load existing ones and save your current one. In the Edit tab you can see all the tabs you can use for your work. These tabs can be closed and opened as you like, as well as moved around in the window as you like. This allows you to customize your working environment. In the debug tab you can open the browser console in case you accidentally closed it or show the window in full screen. 
 
 ![BildEditorAufbauExampleScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/bb2671fb-e08a-476c-b042-f707c5a9d483)
 
