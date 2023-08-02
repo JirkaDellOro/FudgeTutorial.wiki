@@ -66,43 +66,44 @@ The project has been created, but there is no content to view it yet. If you wan
 
 ![BildNothingHereScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/4b561b83-d33d-4483-aecb-7df9c31d1865)
 
-Um etwas auf dem Browser zu sehen, müssen wir nun einen Graph, ein Mesh und Material in das Projekt hinzufügen. Um dies zu tun, rechtsklickt man auf Internal im Editor und befolgt die Schritte auf dem folgenden Bild:
+Now, to see something on the browser, we need to add a graph, mesh and material to the project. To do this, right-click on Internal in the editor and follow the steps on the following image:
 
 ![BildAblaufCreateMesh](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/21f603d5-7e23-425a-b4ca-bd2e81428587)
 
-## Projekt im Browser testen
-Wenn du das Projekt live im Browser testen oder auf anderen Geräten testen möchtest, kannst du dies über
-* LiveServer Plugin, welches VSC zur Verfügung stellt. 
+## Test the project in the browser
+If you want to test the project live in the browser or test it on other devices, you can do this via
+* LiveServer plugin, which VSC provides. 
 * localhost
-* GitHub Pages, wo du dein Projekt auf GitHub hochlädst
+* GitHub Pages, where you upload your project to GitHub.
 
-## JSON Überblick
-Wenn du auf deiner Entwicklungsumgebung die internal.json Datei anschaust, wirst du alle Ressourcen sehen, die FUDGE im Laufe des Projektes erstellt hat, welche Attribute sie verfügen und wie sich zueinander verhalten. Hier siehst du den Graph, das Mesh und das Material, welche du im vorherigen Schritt erstellt hast.
+## JSON Overview
+If you look at the internal.json file on your development environment, you will see all the resources that FUDGE has created over the course of the project, what attributes they have, and how they relate to each other. Here you can see the graph, mesh and material you created in the previous step.
 
 ![BildAufbauJSON](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/0722d4b7-635b-4989-bac3-f47007967c10)
 
-Fürs erste, sind die Ressourcen nur vorhanden. Im Laufe des Tutorials, wird sich die Datei stets verändern und erweitern, da wir neue Objekte hinzufügen und vorhandene miteinander verbinden. 
+For now, the resources are just there. Throughout the tutorial, the file will change and expand as we add new objects and connect existing ones. 
 
-## Graph aufbauen
-Um die erstellten Ressourcen im Browser anzusehen, müssen diese erstmal einen Knoten angehängt werden. 
-Dafür muss im Editor ein Knoten erstellt werden. Wenn man den Graphen in den Editor reinzieht, erstellt dieser selbst einen Knoten.
+## Build a graph
+To view the created resources in the browser, they must first be attached to a node. 
+For this, a node must be created in the editor. If you drag the graph into the editor, it will create a node itself.
 
 ![BildCreateNodeScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/15baf0ef-a8f8-4818-883d-64b774908f04)
 
-Für die restlichen Komponenten, muss man selbst einen Knoten erstellen und die Ressourcen anhängen. Dies kann man per Drag&Drop tun. Zuerst das Mesh, dann das Material. Man kann auch alternativ per rechtsklick- add Component - ComponentMesh/ComponentMaterial die Komponenten erstellen und denen dann die gewünschten Ressourcen vom Internal-Tab anhängen.
+For the remaining components, you have to create a node yourself and attach the resources. This can be done by drag&drop. First the mesh, then the material. Alternatively, you can create the components by right-clicking - add Component - ComponentMesh/ComponentMaterial and then attach the desired resources from the Internal tab.
+
 ![BildAppendResources](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/51a230f3-abb2-43e1-b141-0de3e7726858)
 
 
 ## Pivot
-Jeder Knoten und jede Ressource hat ihren eigenen Punkt(Pivot) im Koordinatensystem. Um diesen Punkt lassen die sich bewegen, rotieren und skalieren.
+Each node and resource has its own point (pivot) in the coordinate system. Around this point they can be moved, rotated and scaled.
 
 ![BildComponentAttributesScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/0c155834-644b-4294-b6c5-bbd359c70e49)
 
 
-* Tipp: Man kann die Operationen über die Zahlenwerte bearbeiten, als auch per Tastenkombinationen ((translate(X,Y,Z+Mouse move)),(rotate),(scale)) und mit der Maus im Grapheneditor bearbeiten.
+* Tip: You can edit the operations via the numerical values, as well as via key combinations ((translate(X,Y,Z+Mouse move)),(rotate),(scale)) and with the mouse in the graph editor.
 
-## Meshes und ihre Parameter
-FUDGE bietet dir verschiedene Meshes an, die du für dein Projekt verwenden kannst.
+## Meshes and their parameters
+FUDGE offers you several meshes that you can use for your project.
 * MeshCube -  Generates a simple cube with edges of length 1, each face consisting of two trigons
 * MeshPolygon - Generates a flat polygon. All trigons share vertex 0, so careful design is required to create concave polygons. Vertex 0 is also associated with the face normal.
 * MeshExtrusion - Generates an extrusion of a polygon by a series of transformations
@@ -116,46 +117,44 @@ The terrain is always 1 in size in all dimensions,fitting into the unit-cube. Re
 * MeshSphere - Generate a UV Sphere with a given number of sectors and stacks (clamped at 128*128)
 * MeshSprite - Generate two quads placed back to back, the one facing in negative Z-direction is textured reversed
 * MeshTorus - Generate a Torus with a given thickness and the number of major- and minor segments
-(kurze Beschreibungen zu den verschiedenen Meshes und ihre Besonderheiten/Funktionen)
-(Hier verweisen dass man bei Polygone mit der Tastenkombination alt+shift+arrowDown/Up Vertices hinzufügen kann)
+
 
 ## Materials
-Shader realisieren Oberflächeneigenschaften des 3D-Objekts, wie zum Beispiel Glanz und Mattheit, Unebenheiten, Farbe und Textur. Ohne Shader können wir das Mesh im Graph gar nicht sehen. FUDGE bietet verschiedene Shader für unterschiedliche Anwendungsfälle an.
+Shaders realize surface properties of the 3D object, such as gloss and matte, bumps, color and texture. Without shaders we can't see the mesh in the graph at all. FUDGE offers different shaders for different use cases.
 
-Man kann auch Bilder, Grafiken oder Texturen extern in das Projekt laden und in die Shader einbinden. Dafür legt man im Projekt einen neuen Ordner an, fügt ein Bild ein, bindet diese an eine Komponente und hängt es im Anschluss an das Mesh. 
+You can also load images, graphics or textures externally into the project and include them in the shaders. To do this, create a new folder in the project, insert an image, bind it to a component and then attach it to the mesh. 
 
 ![BildLinkHfuToShader](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/c36e099b-501d-4199-890a-dfa625adf08b)
 
 ## Lights
-Die Szene benötigt Licht, damit man im Browser die Objekte sehen kann. Der Editor schaltet automatisch Licht ein, wenn er erkennt, dass im Graphen kein Licht existiert.
+The scene needs light so that you can see the objects in the browser. The editor automatically turns on light when it detects that no light exists in the graph.
 ![BildLightIcon](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/b410d612-c167-4d74-a992-5b8f63e8c0be)
 
-Geben wir nun unserem Quader eine Licht Komponente. Dafür wählen wir den Node aus, wo der Quader ist und rechtsklicken auf den Components-Tab im Editor. Daraufhin auf addComponents -> LightComponent um die Komponente dem Node hinzuzufügen.
+Now let's give our box a light component. To do this, we select the node where the box is and right-click on the Components tab in the editor. Then click on addComponents -> LightComponent to add the component to the node.
 
 ![BildCreateLight](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/767a6e17-afa0-41cf-b64f-3623aa7c4cb1)
 
-Es gibt verschiedene Arten von ComponentLight. neben den Typen, kann man auch die Farbe des Lichtes, sowie die Größe und Richtung des Lichtes verändern. Wie sich die verschiedenen Arten verhalten, kann man in der FUDGE-Wiki einsehen.
+There are different types of ComponentLight. Besides the types, you can also change the color of the light, as well as the size and direction of the light. How the different types behave can be seen in the FUDGE wiki.
 
 ## Transform
-Wenn man ein Objekt mit verschiedenen Meshes verschieben möchte, muss man jedes einzelne Mesh nacheinander bewegen. das ist natürlich mühselig. Der einfache Weg ist es, die Nodes als Children an ein ParentNode anzuhängen und diese mit ComponentTransform zu verschieben.
-Erstelle hierfür einen neuen Node und ziehe die Nodes rein, die du gemeinsam verschieben möchtest. Diese werden die Children sein. Zu guter Letzt fügt man dem ParentNode die Komponente ComponentTransform hinzu.
+If you want to move an object with different meshes, you have to move each mesh one by one. this is of course tedious. The easy way is to attach the nodes as children to a ParentNode and move them with ComponentTransform.
+Create a new node and drag in the nodes you want to move together. These will be the children. Then add the ComponentTransform component to the ParentNode.
 
 ![BildCreateParentAndTransformCompScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/4d11ff23-3868-4a6f-8383-447229d288b1)
 
-Jetzt kann man über dem Parent, alle Children über die Komponente zusammen bewegen, skalieren und rotieren.
+Now you can move, scale and rotate all the children together via the parent´s component.
 
-In der internal.json Datei kann man alle Objekte einsehen, wie diese aufgebaut sind, welche Materialien sie haben und wie sie untereinander verbunden sind. 
-(Die ganze json Datei einzubinden wäre zu groß, soll ich da einfach n teil von Code nehmen und zeigen wie genau diese aufgebaut ist?)
+In the internal.json file you can see all objects, how they are built, which materials they have and how they are connected to each other. 
 
-## HTML-Datei durchgehen
-Die index.html Datei ist das Kernstück des Projektes. Hier kommt nämlich alles zusammen. In der Datei kann man den Namen, der Seite umbenennen, als auch alle Verlinkungen bearbeiten und einsehen(internal.json/CustomScript/AutoViewScript). Hier ist es auch hilfreich auf die Kommentare zu achten.
-Falls man zum Beispiel später im Projekt Physik benötigt, ist es notwendig, die Zeile hinterher zu unkommentieren, damit diese im Projekt eingebunden wird.
-Die Fudge-Core und -Aid Library werden in der html-Datei aus dem Internet geholt. Wenn man also lokal arbeiten möchte, ist es notwendig die Library lokal anzulegen und den Pfad in der Datei zu ändern.
-Das Dialog-Element ist am Start notwendig, damit Audio-Elemente(falls man diese eingebaut hat) gestarten werden können und die Maus-Position im Browser, bei Interaktion, gelocked werden kann. Man kann das also wie eine Art "Start"-Knopf sehen. 
+## HTML-file
+The index.html file is the core of the project. This is where everything comes together. In the file you can rename the page, as well as edit and view all links (internal.json/CustomScript/AutoViewScript). Here it is also helpful to pay attention to the comments.
+For example, if you need physics later in the project, it is necessary to uncomment the line afterwards so that it is included in the project.
+The fudge-core and -aid library are fetched from the internet in the html file. So if you want to work locally, it is necessary to create the library locally and change the path in the file.
+The dialog element is necessary at the start, so that audio elements (if you have built them in) can be started and the mouse position in the browser can be locked when interacting. So you can see this like a kind of "start" button. 
 
 ## Autoview-Script
-Das AutoView-Script ermöglicht das Einsehen des Graphen im Internetbrowser. Da wir selber im Projekt noch keine Kamera aufgebaut haben, stellt das Skript selbst eine Orbit-Kamera in die Szene, wirft den Graphen auf das Canvas-Element im Browser und gibt uns somit die Möglichkeit, unser Projekt live zu begutachten.
-Folgende Tastenkürzel sind hilfreich für die Navigation im AutoView:
+The AutoView script allows viewing the graph in the internet browser. Since we have not yet set up a camera in the project ourselves, the script itself places an orbit camera in the scene, casts the graph onto the canvas element in the browser, and thus gives us the ability to view our project live.
+The following keyboard shortcuts are helpful for navigating in AutoView:
 | Interaction                       | Function                                             |
 | ----------------------------------|:----------------------------------------------------:|
 | left click                        | setting the point of rotation                        |
@@ -165,26 +164,26 @@ Folgende Tastenkürzel sind hilfreich für die Navigation im AutoView:
 | alt + right click + mousemovement | zoom in/out                                          |
 
 
-### Aufbau Autoview-Script
-Das Script dient lediglich nur als eine Art "Startup". Es zeigt den Graph an, welcher in der HTML-Datei angegeben wird, spielt die Sounds ab, falls welche in der Szene existieren und fügt eine Orbit Kamera hinzu.
-Es wird nicht empfohlen, dieses Script zu erweitern. Stattdessen verwende die Zeilen als Schablone um ein Teil der Funktionalitäten in deinen Code zu implementieren, da das Script im Laufe des Projektes für dich obsolet wird.
+### Structure autoview script
+The script only serves as a kind of "startup". It displays the graph specified in the HTML file, plays the sounds if any exist in the scene and adds an orbit camera.
+It is not recommended to extend this script. Instead, use the lines as a template to implement some of the functionality in your code, as the script will become obsolete for you as the project progresses.
 
 
 ## Coding
-### Hinweise
-* Fürs weitere Coding wird TypeScript empfohlen, um gängige Fehler die bei reinem JavaScript passieren, zu vermeiden.
-* WICHTIG: Die d.ts Datei im Subfolder @types MUSS mit der aktuellen FUDGE Version übereinstimmen, damit der TypeScript-Compiler dir die vollständige Unterstützung bieten kann
-* Im Laufe des Projektes können weitere d.ts Dateien auftauchen, um weitere Hilfestellung geben zu können(Falls du mit FUDGE-NET, etc. arbeiten möchtest).
-* die tsconfig Datei gibt dem Compiler Anweisungen, wie er deinen geschrieben Code zu kompilieren hat.
-* Zu beachten gilt, dass all dein Code beim Kompilieren in **Script.js** im Build Ordner landet.
+### Notes
+* For further coding, TypeScript is recommended to avoid common errors that happen with pure JavaScript.
+* IMPORTANT: The d.ts file in the @types subfolder MUST match the current FUDGE version in order for the TypeScript compiler to provide you with full support.
+* As the project progresses, other d.ts files may come up to provide further assistance(If you want to work with FUDGE-NET, etc.).
+* the tsconfig file gives instructions to the compiler how to compile your written code.
+* Note that all your code ends up in **Script.js** in the build folder when compiled.
 ### Main.ts
-Im Script Ordner deines Projektes befinden sich 2 Ordner: Build und Source. im Build landet all dein kompilierter Code in Script.js.
-In diesem Script befindet sich erstmals nur die Warnung, die du immer beim Starten des Projektes in der Browserkonsole siehst.
+In the script folder of your project there are 2 folders: build and source. in build all your compiled code ends up in script.js.
+In this script, for the first time, there is only the warning that you always see in the browser console when you start the project.
 
 ![BildErrorLogJSScaled](https://github.com/JirkaDellOro/FudgeTutorial/assets/101626054/8e1be273-7a9b-41eb-9bb9-0acada6104c9)
 
-Im Source Ordner befindet sich neben der tsconfig Datei und dem @types Ordner nun 2 .ts Dateien: CustomComponentScript und Main.
-das CustomComponentScript heben wir uns für später auf. werfen wir erstmal einen Blick auf Main.ts.
+In the source folder you will find the tsconfig file, the @types folder and 2 .ts files: CustomComponentScript and Main.
+We will save the CustomComponentScript for later. Let's have a look at Main.ts first.
 
 ```
 namespace Script {
@@ -210,9 +209,11 @@ namespace Script {
 
 ```
 
-Fürs erste steht da nicht viel drin. Wie wir dann mit Loop/Update arbeiten, wird in den folgenden Kapitel erklärt. Schauen wir erstmal, dass wir die Warnung aus der Konsole loswerden. Dafür builden wir einfach Main.ts das erste mal über die Entwicklungsumgebung(VSCode = CTRL+Shift+B - npm:build task).
-Nachdem dies abgeschlossen ist, sollte die Script.js Datei so aussehen:
+For now, there is not much in it. How to work with Loop/Update will be explained in the following chapters. Let's first see that we get rid of the warning from the console. For this we simply build Main.ts the first time via the development environment (VSCode = CTRL+Shift+B - npm:build task).
+After this is done, the Script.js file should look like this:
+
 [BildScriptJsAfter]
+
 ## Manipulation
 
 ## Loop
