@@ -172,7 +172,7 @@ It is not recommended to extend this script. Instead, use the lines as a templat
 ## Coding
 ### Notes
 * For further coding, TypeScript is recommended to avoid common errors that happen with pure JavaScript.
-* IMPORTANT: The d.ts file in the @types subfolder MUST match the current FUDGE version in order for the TypeScript compiler to provide you with full support.
+* **IMPORTANT**: The d.ts file in the @types subfolder MUST match the current FUDGE version in order for the TypeScript compiler to provide you with full support.
 * As the project progresses, other d.ts files may come up to provide further assistance(If you want to work with FUDGE-NET, etc.).
 * the tsconfig file gives instructions to the compiler how to compile your written code.
 * Note that all your code ends up in **Script.js** in the build folder when compiled.
