@@ -1,6 +1,8 @@
 
+![Tutorial_Header01](https://github.com/JirkaDellOro/FudgeTutorial/assets/48796243/bb570e8a-748b-4f85-8834-e7244f21e3b9)
 
-Welcome to the FudgeTutorial wiki. Here you can learn how FUDGE is built and how to work with its functionalities.
+Welcome to
+ the FudgeTutorial wiki. Here you can learn how FUDGE is built and how to work with its functionalities.
 
 # Getting started
 
