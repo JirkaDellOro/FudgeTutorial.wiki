@@ -12,6 +12,8 @@ First of all, you need to set up the working environment. Here we will show you 
 
 this is optional, as you will be able to download the repository locally even without an account. Note, however, that upcoming changes to the engine will not be applied and you will have to manually re-download new versions.
 
+A new account can be created [here](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home).
+
 ## download/clone FUDGE-Repository 
 Open the FUDGE repository via Code -> Clone or via GitHub Desktop and clone the repository. As mentioned earlier, you can simply download the repository as a ZIP locally to your working environment.
 
